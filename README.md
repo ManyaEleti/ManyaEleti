@@ -17,7 +17,7 @@
 
 ## About Me
 
-ML and Data Engineer with 3.5 years of production experience in financial services (JPMorgan Chase, Accenture), specializing in the full ML lifecycle — feature engineering, model training, deployment, monitoring, and retraining at scale.
+ML and Data Engineer with 3.5 years of production experience in financial services (JPMorgan Chase, Accenture), specializing in the full ML lifecycle - feature engineering, model training, deployment, monitoring, and retraining at scale.
 
 Currently completing my **MS in Data Science at UMBC (GPA 3.87)** with a focus on Generative AI, RAG pipelines, and LLM applications for real-world data problems.
 
