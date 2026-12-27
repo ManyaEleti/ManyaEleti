@@ -1,79 +1,68 @@
-<h1 align="center">Hi, I'm Manya Eleti </h1>
+<h1 align="center">Hi, I'm Manya Eleti</h1>
 
 <p align="center">
-  <b>Machine Learning Engineer · Data Engineer · Generative AI</b><br> · MS Data Science @ UMBC · Maryland, USA
+  <b>Machine Learning Engineer · Data Engineer · Data Scientist</b><br>
+  MS Data Science @ UMBC (GPA 3.87) · Maryland, USA
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lakshmi-manya-eleti-116142241/">linkedin.com/in/lakshmi-manya-eleti-116142241</a>
+  <a href="https://www.linkedin.com/in/lakshmi-manya-eleti-116142241/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:manyaeleti@gmail.com">manyaeleti@gmail.com</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ManyaEleti">github.com/ManyaEleti</a>
+  <a href="https://github.com/ManyaEleti">GitHub</a>
 </p>
 
 ---
 
 ## About Me
 
-ML Engineer and Data Engineer with production experience across financial services, specializing in the full ML lifecycle from feature engineering and model development to deployment, monitoring and retraining at scale.
+ML and Data Engineer with 3.5 years of production experience in financial services (JPMorgan Chase, Accenture), specializing in the full ML lifecycle — feature engineering, model training, deployment, monitoring, and retraining at scale.
 
-Currently pursuing **MS in Data Science at UMBC (GPA 3.97)** with a research focus on Generative AI, RAG pipelines and LLM applications applied to real-world financial data problems.
+Currently completing my **MS in Data Science at UMBC (GPA 3.87)** with a focus on Generative AI, RAG pipelines, and LLM applications for real-world data problems.
 
-I build things that work in production not just notebooks.
-
----
-
-## Areas of Focus
-
--  **Machine Learning** — fraud detection, churn prediction, risk analytics at production scale
--  **Generative AI & RAG** — LLM applications, vector databases, semantic search on real data
--  **Data Engineering** — ETL pipelines, AWS infrastructure, data warehousing
--  **Cybersecurity ML** — malware and threat detection systems
+I build things that work in production, not just notebooks.
 
 ---
 
 ## Featured Projects
 
-| Project | Description | Stack | Results |
-|---|---|---|---|
-| [SEC Filing Analyzer](https://github.com/ManyaEleti/sec-filing-analyzer) | Production RAG platform — natural language querying over real SEC 10-K filings with automated risk detection | FAISS · Llama 3.1 · Streamlit · SEC EDGAR | 8 companies · 7 risk categories |
-| [Customer Churn Prediction](https://github.com/ManyaEleti/customer-churn-prediction) | End-to-end ML pipeline with FastAPI deployment on AWS EC2 | XGBoost · FastAPI · Docker · AWS | ROC-AUC 0.88 · $2.86M risk identified |
-| [Malware Attack Prediction](https://github.com/ManyaEleti/malware-attack-prediction) | 5-model comparison with SMOTE on 23,856 records | Scikit-learn · XGBoost · SMOTE | 95.53% accuracy |
-| [Feature Engineering Study](https://github.com/ManyaEleti/Evaluating-the-Impact-of-Feature-Engineering-on-Machine-Learning-Model-Performance) | Controlled experiments measuring feature engineering impact across 4 classifiers | Scikit-learn · Pandas | 30,000+ credit records |
+| Project | What It Does | Stack |
+|---------|-------------|-------|
+| [GitHub Pulse](https://github.com/ManyaEleti/github-pulse) | Production data + ML platform: GH Archive event stream → partitioned Parquet → DuckDB/dbt warehouse → XGBoost breakout prediction → FastAPI serving. 96 tests, full CI/CD, Docker multi-stage builds | Dagster · DuckDB · dbt · XGBoost · MLflow · FastAPI · PyArrow · Docker · GitHub Actions |
+| [SignSpeak](https://github.com/ManyaEleti/SignSpeak-ASL-Digit-Recognizer) | Real-time ASL digit recognition on NVIDIA Jetson Orin Nano — edge ML with live camera inference | PyTorch · NVIDIA Jetson · OpenCV · CUDA |
+| [SEC Filing Analyzer](https://github.com/ManyaEleti/sec-filing-analyzer) | RAG platform for natural language querying over SEC 10-K filings with automated risk detection | FAISS · Llama 3.1 · Streamlit · SEC EDGAR |
 
 ---
 
 ## Technical Skills
 
-**Generative AI & LLMs**
-RAG Pipelines · FAISS · Sentence Transformers · LangChain · Llama 3.1 · Groq API · Vector Databases · Prompt Engineering
-
-**Machine Learning**
-XGBoost · Random Forest · Logistic Regression · SMOTE · Feature Engineering · Hyperparameter Tuning · Cross-Validation · Model Evaluation
-
-**MLOps & Deployment**
-Docker · FastAPI · AWS (EC2, S3, Glue, Redshift) · Model Monitoring · Automated Retraining · Pipeline Automation
+**ML & Data Science**
+XGBoost · scikit-learn · PyTorch · Feature Engineering · Experiment Tracking (MLflow) · Model Evaluation · Statistical Analysis · A/B Testing
 
 **Data Engineering**
-ETL Pipelines · Data Warehousing · SQL Optimization · Data Quality Validation
+Dagster · dbt · DuckDB · PyArrow/Parquet · ETL Pipelines · Data Quality Validation · Data Warehousing · SQL
+
+**Generative AI & LLMs**
+RAG Pipelines · FAISS · Sentence Transformers · LangChain · Llama 3.1 · Vector Databases · Prompt Engineering
+
+**MLOps & Deployment**
+Docker · FastAPI · AWS (EC2, S3, Glue, Redshift) · GitHub Actions CI/CD · Model Monitoring
 
 **Languages & Tools**
 
-`Python` `SQL` `AWS` `Docker` `FastAPI` `Streamlit` `Scikit-learn` `XGBoost` `FAISS` `Git` `Jupyter` `Linux`
+`Python` `SQL` `AWS` `Docker` `FastAPI` `Git` `Linux` `Jupyter` `Streamlit`
 
 ---
 
 ## Education
 
-- **University of Maryland, Baltimore County (UMBC)** — MS Data Science *(Jan 2025 – Dec 2026)* · GPA 3.97
+**University of Maryland, Baltimore County (UMBC)** — MS Data Science *(Jan 2025 - Dec 2026)* · GPA 3.87
 
 ---
 
-## Currently Open To
+## Open To
 
-- Full-time roles: **ML Engineer · Data Engineer · AI Engineer · GenAI Engineer**
+Full-time roles: **ML Engineer · Data Engineer · Data Scientist · Data Analyst · AI Engineer**
 
-- Fall 2026 internships in ML/AI/Data
-
-- United States · Open to remote, hybrid and Onsite
+United States · Open to remote, hybrid, and onsite
